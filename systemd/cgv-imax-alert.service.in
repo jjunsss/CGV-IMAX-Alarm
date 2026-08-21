@@ -1,0 +1,20 @@
+[Unit]
+Description=CGV IMAX new-showtime Slack alert
+After=graphical-session.target network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+UMask=0077
+WorkingDirectory=@PROJECT_DIR@
+EnvironmentFile=-@PROJECT_DIR@/.env
+Environment=DISPLAY=@DISPLAY@
+Environment=XAUTHORITY=@XAUTHORITY@
+Environment=CGV_STARTUP_TEST_FILE=@PROJECT_DIR@/data/send-final-test-once
+ExecStart=@NODE_PATH@ @PROJECT_DIR@/monitor.mjs
+Restart=on-failure
+RestartSec=60
+TimeoutStopSec=15
+
+[Install]
+WantedBy=default.target

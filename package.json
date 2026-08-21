@@ -1,0 +1,14 @@
+{
+  "name": "cgv-imax-alarm",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node monitor.mjs",
+    "once": "node monitor.mjs --once",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
