@@ -1,6 +1,7 @@
 # CGV IMAX Alarm
 
-센텀시티 또는 용산아이파크몰 IMAX의 **새 날짜·새 상영 회차**를 확인해 Slack으로 알려주는 개인용 알림 도구입니다.
+센텀시티 또는 용산아이파크몰 IMAX의 **새 날짜·새 상영 회차**를 확인해 Slack으로 알려주는 알림 도구입니다.
+<img width="329" height="756" alt="{3CF8FCBA-F337-4EB3-B9F3-0C84FF24907C}" src="https://github.com/user-attachments/assets/3cf3ee80-efc3-4946-89fb-8a74926d2090" />
 
 ```text
 🎬 CGV IMAX 새 회차가 열렸습니다
